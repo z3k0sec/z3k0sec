@@ -1,7 +1,7 @@
 - 👋 Hello world, I'm @z3k0sec o/
-- 👀 OSCP Certified | Penetration Tester | Security Researcher | Ethical Hacker | Bug Bounty Hunter
-- 🌱 I’m currently doing security research related to WebKit. 
-- 📫 Contact me via Twitter https://twitter.com/z3k0sec or via E-Mail z3k0sec@proton.me.
+- 👀 Security Researcher / Ethical Hacker / Penetration Tester
+- 🌱 I’m currently doing security research into browser engines, routers and all sorts of stuff.
+- 📫 Contact me via X https://x.com/z3k0sec or via E-Mail z3k0sec@proton.me.
 
 <!---
 z3k0sec/z3k0sec is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
